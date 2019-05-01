@@ -25,6 +25,9 @@ The development and implementation of this specification can therefore help visi
 
 ## Non-goals
 
+### APIs
+This specification does not define any APIs, and does not intend to. Any APIs needed may be defined in other specifications later, or indeed may already exist, for example Text Track Cues, Web Audio etc.
+
 ### Existing distribution formats
 This specification is not expected to replace existing distribution formats that are already adopted widely, for example the DVB specification in [ETSI TS 101 154 (PDF)](https://www.etsi.org/deliver/etsi_ts/101100_101199/101154/02.05.01_60/ts_101154v020501p.pdf), nor the existing specifications that assist with the broadcast playout of such services, for example [BBC Research & Development White Paper 198](https://www.bbc.co.uk/rd/publications/whitepaper198). However it can be used upstream of those to direct the audio mixing on the server side prior to onward distribution either as "receiver mix" or "broadcaster mix".
 
