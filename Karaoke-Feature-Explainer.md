@@ -132,6 +132,7 @@ a song lyrics
 <marker type="karaoke-next-end" time="20.1s"/>
 ...
 ```
+In the above approach, the "karaoke-start" approach would not work if the user is seeking in the middle of the karaoke.
 
 ### Approach 4: transitions
 This approach proposes a model inspired by CSS Transitions, where transitions can be assigned to paragraphs and/or spans.
@@ -165,5 +166,8 @@ In the above, only one transition can be assigned per element, which could be pr
 </div>
 ```
 
-## References & acknowledgements
-The member of the TTWG.
+## References 
+Proposed [Highlight API](https://github.com/MicrosoftEdge/MSEdgeExplainers/blob/master/highlight/explainer.md)
+
+## Acknowledgements
+The member of the TTWG, Tess O'Connor.
