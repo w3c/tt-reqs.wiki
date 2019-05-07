@@ -75,16 +75,16 @@ but has the following drawbacks:
 Another way to solve the color highlight scenario above is the following:
 ```
 <p begin="10s" end="20s">
-<span><set begin="10s" tts:color="yellow">This is</span> 
-<span><set begin="12s" tts:color="yellow">one line of</span> 
-<span><set begin="15s" tts:color="yellow">a song lyrics</span>
+<span><set begin="0s" tts:color="yellow">This is</span> 
+<span><set begin="2s" tts:color="yellow">one line of</span> 
+<span><set begin="5s" tts:color="yellow">a song lyrics</span>
 </p>
 ```
 This approach has the following advantages:
 - more compact (no text repeated)
 
 but has the following drawbacks:
-- animations today do not allow changing the style attribute. One has to animate all styles separately.
+- animations today do not allow changing the style attribute. One has to animate all styles separately by using multiple attributes on the set element.
 - the exact styles to be animated have to be explicit and cannot be left implementation-specific. There is no semantics indicating that the highlight is a karaoke one, and that it can be replaced by an implementation or even deactivated by the user.
 - transitioning a mark from the last word of an event to the first word of the next event cannot (at least easily) be represented as the position of the last word the previous event is not: a) explicit (it depends on layout) and b) gone at the time of the ISD for the next event is processed (some state across ISDs has to be preserved)
 
