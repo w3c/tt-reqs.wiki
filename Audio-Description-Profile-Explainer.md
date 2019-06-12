@@ -5,7 +5,7 @@ Last update: 2019-05-01
 
 Audio descriptions are a spoken audio description of the visual scenes in videos, intended for audience members who cannot see the image adequately. They are also known as video descriptions.
 
-ADPT is a document format for the exchange of audio description scripts and audio mixing instructions, supporting the workflow from scripting to audio mixing. Until now there has been no open standard format that supports the requirements for that workflow; rather there have been proprietary exchange formats for scripting and voicing tools and open formats for the distribution of audio description.
+[ADPT](https://w3c.github.io/adpt/) is a document format for the exchange of audio description scripts and audio mixing instructions, supporting the workflow from scripting to audio mixing. Until now there has been no open standard format that supports the requirements for that workflow; rather there have been proprietary exchange formats for scripting and voicing tools and open formats for the distribution of audio description.
 
 The functional requirements of the workflow that need to be supported are included in the specification; in summary they are:
 * timed opportunities for voicing a description are identified, usually when overlapping the programme audio is acceptable, for example when there is no dialogue;
